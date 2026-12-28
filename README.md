@@ -1,2 +1,0 @@
-# stolr
-test place
