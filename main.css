@@ -257,7 +257,7 @@ LEAVE UNCHANGED EVEN IF IT DOESN'T HAVE USES IN THE index.html FILE!!!)
 
 /* recolor and restyle of misc word 'ЛПР' */
 .lpr {
-    color: darkgreen;
+    color: green;
     font-weight: bold;
 }
 
